@@ -68,7 +68,7 @@ Use Ollama, LM Studio or llama.cpp away from home with no VPN, no public URL and
 
 Claude Code, Codex, your editor and other AI apps can use local models on your computer and remote models across your [paired network](https://www.olace.app/docs/pairing), end to end encrypted, as if they were local.
 
-On your home PC or rented server, you only install Olace, sign in and pair it once. There’s no server to run there, and no port, VPN, public URL or API key to set up.
+On your home PC or a rented GPU machine, you install Olace, sign in and pair it once. There’s no port, VPN, public URL or API key to set up.
 
 [Olace Bridge](https://www.olace.app/docs/bridge) speaks the OpenAI and Anthropic APIs on one local address, so any app that accepts an OpenAI-compatible or Anthropic-compatible endpoint works with it. Bridge is free on every plan.
 
@@ -94,10 +94,10 @@ These Olace repositories are open source, including the encryption libraries the
 
 This repository is for downloads, issues and discussions.
 
-- **Found a bug?** [Open an issue](https://github.com/Olace-app/olace/issues). Include your platform, the Olace version and the runtime you use.
-- **A question or an idea?** [Start a discussion](https://github.com/Olace-app/olace/discussions).
-- **Something about your account or a payment?** Email [support@olace.app](mailto:support@olace.app). Please keep account details out of public issues.
-- **News and updates?** Follow [@OlaceApp](https://x.com/OlaceApp) on X.
-- **A security issue?** Email [security@olace.app](mailto:security@olace.app). See our [security policy](https://github.com/Olace-app/transparency/blob/main/SECURITY.md).
+- **Bugs.** [Open an issue](https://github.com/Olace-app/olace/issues). Include your platform, the Olace version and the runtime you use.
+- **Questions and ideas.** [Start a discussion](https://github.com/Olace-app/olace/discussions).
+- **Account and payments.** Email [support@olace.app](mailto:support@olace.app). Please keep account details out of public issues.
+- **News.** Follow [@OlaceApp](https://x.com/OlaceApp) on X.
+- **Security.** Email [security@olace.app](mailto:security@olace.app). See our [security policy](https://github.com/Olace-app/transparency/blob/main/SECURITY.md).
 
 Own the intelligence. Keep the convenience.
