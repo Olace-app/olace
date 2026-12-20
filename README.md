@@ -68,7 +68,7 @@ Use Ollama, LM Studio or llama.cpp away from home with no VPN, no public URL and
 
 Claude Code, Codex, your editor and other AI apps can use local models on your computer and remote models across your [paired network](https://www.olace.app/docs/pairing), end to end encrypted, as if they were local.
 
-On your home PC or a rented GPU machine, you install Olace, sign in and pair it once. There’s no port, VPN, public URL or API key to set up.
+On your home PC or a rented GPU machine, you only install Olace, sign in and pair it once. There’s no server to run, and no port, VPN, public URL or API key to set up.
 
 [Olace Bridge](https://www.olace.app/docs/bridge) speaks the OpenAI and Anthropic APIs on one local address, so any app that accepts an OpenAI-compatible or Anthropic-compatible endpoint works with it. Bridge is free on every plan.
 
