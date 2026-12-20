@@ -2,16 +2,15 @@
 
 **AI that runs at home and travels with you.**
 
-Run AI on your computer and use it from your phone, laptop, browser or terminal, even when you’re away. Pair your devices for free with a tap or QR code. No VPN or port forwarding. The connection is end-to-end encrypted.
+Run AI on your computer and use it from your phone, laptop, browser or terminal, even when you’re away. With [Olace Bridge](#olace-bridge), your other AI apps can use remote models from your paired devices as if they were local. Pair your devices for free with a tap or QR code. No VPN or port forwarding. The connection is end-to-end encrypted.
 
 <p>
-  <img src="assets/models.png" width="24%" alt="A model on a computer at home, answering on a phone">
-  <img src="assets/files.png" width="24%" alt="The shared folders of a computer, opened on a phone">
-  <img src="assets/manage.png" width="24%" alt="The models installed on a paired computer, managed from a phone">
-  <img src="assets/pairing.png" width="24%" alt="The encryption numbers for a paired computer">
+  <img src="assets/1-models.png" width="32%" alt="A model on a computer at home, answering on a phone">
+  <img src="assets/2-files-manage.png" width="32%" alt="The shared folders and the installed models of a paired computer, opened on a phone">
+  <img src="assets/3-pairing.png" width="32%" alt="The encryption numbers for a paired computer">
 </p>
 
-Olace works with the models you already have in Ollama, LM Studio and llama.cpp, as well as GGUF files from Hugging Face. On a computer with no models, it recommends one that fits the hardware and sets it up.
+Olace works with the models you already have in Ollama, LM Studio and llama.cpp, as well as GGUF files from Hugging Face. On a computer with no models, it recommends one that fits the hardware and sets it up, then [tunes its settings](https://www.olace.app/docs/hardware) over time so it runs at its best on your computer.
 
 [Website](https://www.olace.app) · [Docs](https://www.olace.app/docs) · [Quickstart](https://www.olace.app/docs/quickstart) · [Pricing](https://www.olace.app/pricing)
 
