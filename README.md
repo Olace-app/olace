@@ -5,7 +5,7 @@
 Run AI on your computer and use it from your phone, laptop, browser or terminal, even when you’re away. Pair your devices for free with a tap or QR code. No VPN or port forwarding. The connection is end-to-end encrypted.
 
 <p>
-  <img src="assets/hero.png" width="24%" alt="A model on a computer at home, answering on a phone">
+  <img src="assets/models.png" width="24%" alt="A model on a computer at home, answering on a phone">
   <img src="assets/files.png" width="24%" alt="The shared folders of a computer, opened on a phone">
   <img src="assets/manage.png" width="24%" alt="The models installed on a paired computer, managed from a phone">
   <img src="assets/pairing.png" width="24%" alt="The encryption numbers for a paired computer">
