@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or idea
+    url: https://github.com/Olace-app/olace/discussions
+    about: Ask a question or suggest something in Discussions.
+  - name: Account or payment
+    url: https://www.olace.app/support
+    about: Email support@olace.app. Keep account details out of public issues.
+  - name: Security issue
+    url: https://github.com/Olace-app/transparency/blob/main/SECURITY.md
+    about: Email security@olace.app.

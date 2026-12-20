@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in Olace is not working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. For anything about your account or a payment, email support@olace.app. For a security issue, email security@olace.app.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where it happened
+      multiple: true
+      options:
+        - Windows
+        - Mac
+        - Linux
+        - iPhone
+        - Android
+        - Web
+        - Command line
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Olace version
+      description: Settings, About in the app, or `olace --version`.
+    validations:
+      required: true
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Where the model runs
+      options:
+        - Ollama
+        - LM Studio
+        - llama.cpp
+        - Olace cloud model
+        - My own API key
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: The model selected when it happened, if it matters.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots or logs. Remove anything private first.
